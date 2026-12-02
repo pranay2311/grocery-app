@@ -11,7 +11,7 @@ const responseJsonSchema = z.toJSONSchema(ReceiptSchema)
 
 // Models are tried in order: if one is overloaded (503) or retired (404), the next one is used.
 // Run `npm run models` to see which models your key can use.
-const MODELS = (process.env.GEMINI_MODELS || 'gemini-3.5-flash,gemini-3.8-flash')
+const MODELS = (process.env.GEMINI_MODELS || 'gemini-3.5-flash,gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash-lite')
   .split(',')
   .map((m) => m.trim())
   .filter(Boolean)

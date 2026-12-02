@@ -25,7 +25,7 @@ The app runs at http://localhost:5173 and the API at http://localhost:5000.
 
 ## How it works
 
-1. **Scan** – `POST /api/receipts/scan` sends the photo to Gemini, which returns store, date, total and items as JSON. Nothing is saved yet.
+1. **Scan** – `POST /api/receipts/scan` sends the photo to LISA (if set up) or Gemini, which returns store, date, total and items as JSON. Nothing is saved yet.
 2. **Review** – the user corrects any mistakes in the table.
 3. **Save** – `POST /api/receipts` saves the store branch, receipt, products (with the receipt spelling as an alias) and one price per item.
 4. **Search** – `GET /api/prices/search?q=milch&groupBy=chain|branch` returns the latest price per chain or branch, cheapest per unit first.
