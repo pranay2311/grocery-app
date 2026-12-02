@@ -14,6 +14,7 @@ server/   Node/Express API – AI receipt reading, MongoDB models, price search
 1. Create a free MongoDB Atlas cluster (M0) and copy its connection string.
 2. Get a free Gemini API key from aistudio.google.com.
 3. Copy `server/.env.example` to `server/.env` and fill in `MONGODB_URI` and `GEMINI_API_KEY`.
+   Optional: add `LISA_BASE_URL`, `LISA_API_KEY` and `LISA_MODEL` to read receipts with LISA (university AI) first, with Gemini as backup. `npm run lisa:models` checks the connection.
 4. Install and run:
 
 ```powershell
