@@ -4,7 +4,7 @@
   "main": "src/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node --watch --env-file-if-exists=.env src/index.js",
+    "dev": "node --watch-path=src --env-file-if-exists=.env src/index.js",
     "start": "node --env-file-if-exists=.env src/index.js",
     "models": "node --env-file-if-exists=.env scripts/list-gemini-models.js",
     "enrich": "node --env-file-if-exists=.env scripts/enrich-products.js",
